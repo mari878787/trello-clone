@@ -1,14 +1,13 @@
-// App.jsx
-// Main application component
-
+import Board from './components/Board.jsx'
+import './App.css'
 import React from 'react';
 
 function App() {
   return (
-    <div className="App">
-      {/* App content goes here */}
-    </div>
-  );
+    <>
+      <Board />
+    </>
+  )
 }
 
-export default App;
+export default App
